@@ -32,4 +32,4 @@ description: 상세설계(SWE.3, Software Detailed Design and Unit Construction)
 - 여기 담긴 ISO 26262 / A-SPICE 관련 내용은 실무 적용을 돕기 위한 요약이며, 공식 표준 문서 원문을 그대로 옮긴 것이 아닙니다. 인증/계약상 엄밀함이 필요한 경우 공식 표준 문서를 확인해야 합니다.
 - `TPL-SWE3-001` 자체는 코딩 표준을 지정하지 않지만, 이 프로젝트는 `CLAUDE.md`에서 코딩 표준(Python 3.12, 품질 지표, camelCase 네이밍)을 이미 확정했습니다 — `coding-and-verification-rules.md`/`tdd` 스킬을 그대로 따르고 다시 제안하지 않습니다.
 - 지정 템플릿(TPL-SWE3-*, TPL-SBOM-001)이 실제로 프로젝트에 있는지 매 작업 시작 시 다시 확인하세요(`WP_Templates/PRC-TPL-001_표준 산출물 양식 등록부.xlsx`).
-- `WP_Templates/Engineering/README.md`의 저작권 고지(교육/실습용, 과정 밖 배포·상업적 이용 시 사전 서면승인 필요)를 유의하세요.
+- 저장소 루트의 `LICENSE`를 따르세요. 상업적 이용은 금지하며, 비상업적 실습에도 Synetics의 사전 서면 허락이 필요합니다.
