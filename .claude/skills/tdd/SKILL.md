@@ -35,4 +35,4 @@ description: 구현(코딩) 시 사용합니다. obra/superpowers의 test-driven
 - 여기 담긴 ISO 26262 / A-SPICE 관련 내용은 실무 적용을 돕기 위한 요약이며, 공식 표준 문서 원문을 그대로 옮긴 것이 아닙니다. 인증/계약상 엄밀함이 필요한 경우 공식 표준 문서를 확인해야 합니다.
 - CLAUDE.md의 camelCase 네이밍 지침은 PEP 8(snake_case 권장) 및 pylint 기본 네이밍 규칙과 다릅니다 — `quality-gates.md`의 `.pylintrc` 설정 예시로 이 차이를 명시적으로 반영해야 하며, 임의로 snake_case로 되돌리지 않습니다.
 - `tdd-workflow.md`/`writing-good-tests.md`는 원문의 예시(TypeScript/jest)를 이 프로젝트 언어(Python/unittest)로 각색한 것이며, 원칙과 어조는 원문을 그대로 따릅니다 — "예외적으로 이번만 TDD를 건너뛴다"는 판단은 반드시 사용자와 먼저 확인하세요(원문의 "Ask your human partner" 원칙).
-- `WP_Templates/Engineering/README.md`의 저작권 고지(교육/실습용, 과정 밖 배포·상업적 이용 시 사전 서면승인 필요)를 유의하세요.
+- 저장소 루트의 `LICENSE`를 따르세요. 상업적 이용은 금지하며, 비상업적 실습에도 Synetics의 사전 서면 허락이 필요합니다.

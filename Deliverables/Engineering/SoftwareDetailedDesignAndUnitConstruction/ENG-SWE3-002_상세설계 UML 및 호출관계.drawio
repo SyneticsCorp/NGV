@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<mxfile host="app.diagrams.net" modified="2026-09-19T00:00:00.000Z" agent="detailed-designer" version="24.7.17" type="device" copyright="교육용 샘플 | © 2026 Synetics | 과정 밖 이용은 사전 서면 승인 필요">
+<mxfile host="app.diagrams.net" modified="2026-09-19T00:00:00.000Z" agent="detailed-designer" version="24.7.17" type="device" copyright="© 2026 Synetics | 상업적 이용 금지 | 비상업적 이용은 사전 서면 허락 필요">
   <diagram id="detail-structure" name="모듈 분해 및 호출관계">
     <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1820" pageHeight="1500" math="0" shadow="0">
       <root>
@@ -83,7 +83,7 @@
         <mxCell id="note_id" value="구현 단위 ID 체계: IU-NNNN(4자리, design-schema.md). 함수는 IU-NNNN.함수명으로 참조. 공통 자료형(ENG-SWE3-001 4장): Phase1(NormalizedSafetyInput 등) + Phase2 신규(CandidateCommand, CrashEvaluationResult, ApproachRiskResult, OverrideDecision, ForcedReleaseResult, Door, CrashStatus) + Phase3 신규(SystemState.OFF, VehicleSpeedLockResult, ISOFIXLockResult, IgnitionOffReleaseResult)." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=11;fontColor=#595959;fontStyle=0;" vertex="1" parent="1"><mxGeometry x="40" y="1230" width="1740" height="50" as="geometry"/></mxCell>
         <mxCell id="note_gap" value="확인 필요 항목(ENG-SWE3-001 10.6/10.11절): SWR-008 PENDING 추론(갭4), SWR-006 override 실제 출력전환 미확정(갭5), SWR-006 ASIL 혼합분류(갭6), IU-0012 releaseReRequested placeholder(갭7), Phase2 이유코드의 ARC-0007/Display 미발행(신규), crash_status 직렬화 타입 가정(신규), gear 필드 미사용(갭12), SWR-018 해제요청 억제 여부(갭14), 접근위험(ASIL B) vs ignition-off(QM) 우선순위(갭16), SWR-003 하강 시 동작(갭17). ARC-0006/0007/0008 최종 ASIL/실제 통신·저장 실패 처리(Phase1 갭 승계)." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=11;fontColor=#C00000;fontStyle=0;" vertex="1" parent="1"><mxGeometry x="40" y="1290" width="1740" height="50" as="geometry"/></mxCell>
 
-        <mxCell id="footer" value="교육용 샘플 | © 2026 Synetics | 과정 밖 이용은 사전 서면 승인 필요" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=top;fontSize=10;fontColor=#666666;fontStyle=0;" vertex="1" parent="1"><mxGeometry x="40" y="1430" width="1740" height="30" as="geometry"/></mxCell>
+        <mxCell id="footer" value="© 2026 Synetics | 상업적 이용 금지 | 비상업적 이용은 사전 서면 허락 필요" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=top;fontSize=10;fontColor=#666666;fontStyle=0;" vertex="1" parent="1"><mxGeometry x="40" y="1430" width="1740" height="30" as="geometry"/></mxCell>
 
         <mxCell id="U16" value="IU-0016(신규)&#xa;Ignition-Off 해제 후보 생성&#xa;evaluate&#xa;QM(우선순위 필수)&#xa;priority=4&#xa;[ARC-0016 / SWR-020]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E2EFDA;strokeColor=#7F7F7F;strokeWidth=2;fontColor=#000000;fontSize=12;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="440" y="690" width="290" height="120" as="geometry"/></mxCell>
 

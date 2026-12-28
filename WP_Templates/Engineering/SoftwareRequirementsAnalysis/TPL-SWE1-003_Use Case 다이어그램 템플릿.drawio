@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<mxfile host="app.diagrams.net" modified="2026-09-17T00:00:00.000Z" agent="Codex" version="24.7.17" type="device" copyright="교육용 샘플 | © 2026 Synetics | 과정 밖 이용은 사전 서면 승인 필요">
+<mxfile host="app.diagrams.net" modified="2026-09-17T00:00:00.000Z" agent="Codex" version="24.7.17" type="device" copyright="© 2026 Synetics | 상업적 이용 금지 | 비상업적 이용은 사전 서면 허락 필요">
   <diagram id="template" name="Page-1">
     <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
       <root>
@@ -23,7 +23,7 @@
         <mxCell id="guide" value="작성 안내&lt;br&gt;1. 시스템 경계와 대상 기능&lt;br&gt;2. 주 액터와 보조 액터&lt;br&gt;3. Use Case와 관계&lt;br&gt;4. 관련 요구사항 ID" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=12;fillColor=#FFF2CC;strokeColor=#BF9000;fontColor=#000000;fontSize=12;" vertex="1" parent="1">
           <mxGeometry x="60" y="500" width="160" height="170" as="geometry"/>
         </mxCell>
-        <mxCell id="footer" value="교육용 샘플 | © 2026 Synetics | 과정 밖 이용은 사전 서면 승인 필요" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;fontColor=#666666;" vertex="1" parent="1">
+        <mxCell id="footer" value="© 2026 Synetics | 상업적 이용 금지 | 비상업적 이용은 사전 서면 허락 필요" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;fontColor=#666666;" vertex="1" parent="1">
           <mxGeometry x="250" y="735" width="820" height="30" as="geometry"/>
         </mxCell>
       </root>
